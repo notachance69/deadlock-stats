@@ -1,3 +1,1 @@
-# Add one deadlock_tool.py command per line, e.g.
-# fetch history 122627581 -o data/history/122627581.json
-# top NAmerica -n 30
+fetch history 122627581 -o data/history/122627581.json
